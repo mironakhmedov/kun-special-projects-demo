@@ -1,3 +1,7 @@
 # Kun.uz special projects block: demo
 
 Design demo. Not a live Kun.uz page. Projects, titles and dates are placeholders.
+
+## Блог Uzbekistan Airways
+
+Демо страницы корпоративного блога: [uzairways-blog/blog.html](uzairways-blog/blog.html), главная Kun.uz с баннером: [uzairways-blog/index.html](uzairways-blog/index.html).
