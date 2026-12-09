@@ -2,6 +2,10 @@
 
 Design demo. Not a live Kun.uz page. Projects, titles and dates are placeholders.
 
+## Блог AVO bank
+
+Демо страницы корпоративного блога: [avo-blog/blog.html](avo-blog/blog.html), главная Kun.uz с баннером: [avo-blog/index.html](avo-blog/index.html).
+
 ## Блог Uzbekistan Airways
 
 Демо страницы корпоративного блога: [uzairways-blog/blog.html](uzairways-blog/blog.html), главная Kun.uz с баннером: [uzairways-blog/index.html](uzairways-blog/index.html).
