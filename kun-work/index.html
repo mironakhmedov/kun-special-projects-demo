@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kun. Работы для брендов</title>
+<meta name="claude:search" content="Раздел «Работы» Kun.uz в духе портфолио креативного агентства: чёрная страница, по которой движется круг-солнце из логотипа. Кейсы корпоративных блогов payme и DOMO с настоящими экранами статей, калькуляторов и продуктовых блоков; зарезервированные места для документальных фильмов, рекламы, PR-видео и ESG-проектов; страница условий и тарифов корпоративных блогов.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sofia+Sans+Condensed:wght@300;400;500&family=Sofia+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+/* Layout idea: a studio case study. Black page, 8px gutters, full-bleed rounded media, chapters = mono label + white statement + grey text + mosaic. */
+:root{color-scheme:dark;--bg:#0a0a0b;--ink:#ffffff;--mut:#989898;--line:#26262a;--panel:#141416;--navy:#0c2f75;--blue:#3b76ff;--hot:#ff7a1a;
+--disp:"Sofia Sans Condensed","Arial Narrow","Roboto Condensed",Arial,sans-serif;--body:"Sofia Sans",Arial,Helvetica,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--g:8px;--r:10px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3,p{margin:0}
+.lab{font:400 11px/1 var(--mono);letter-spacing:.02em;text-transform:uppercase;color:var(--mut)}
+.st{font:300 clamp(30px,4.4vw,64px)/1.02 var(--disp);letter-spacing:-.01em;text-wrap:balance;max-width:22ch}
+.st i{font-style:normal;color:var(--mut)}
+.tx{color:var(--mut);font-size:clamp(16px,1.35vw,19px);max-width:64ch}
+.ch{padding:clamp(56px,9vw,120px) calc(var(--g)*2) 28px;display:grid;gap:18px}
+.mos{display:grid;gap:var(--g);padding:0 var(--g);grid-template-columns:repeat(12,1fr)}
+.m{position:relative;border-radius:var(--r);overflow:hidden;background:var(--panel);min-height:220px;grid-column:span 12}
+.m6{grid-column:span 6}.m4{grid-column:span 4}.m3{grid-column:span 3}.m8{grid-column:span 8}
+@media (max-width:860px){.m6,.m4,.m3,.m8{grid-column:span 12}.m3{grid-column:span 6}}
+@media (max-width:480px){.m3{grid-column:span 12}}
+.pic{aspect-ratio:16/9;min-height:0}.pic video{width:100%;height:100%;object-fit:cover;transform:scale(1.12);will-change:transform;display:block}
+.pic.sq{aspect-ratio:1/1}
+.tag{position:absolute;right:14px;bottom:14px;font:500 9px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);padding:7px 9px;border-radius:5px}
+.pad{padding:clamp(18px,2.2vw,30px);display:flex;flex-direction:column;gap:12px;justify-content:space-between;height:100%}
+.navy{background:var(--navy)}.bl{background:var(--blue)}.hot{background:var(--hot);color:#140800}.hot .lab,.hot .tx{color:#140800}.wh{background:#f2f0ea;color:#0a0a0b}.wh .lab,.wh .tx{color:#55555a}
+.navy .lab,.bl .lab{color:rgba(255,255,255,.7)}.navy .tx,.bl .tx{color:rgba(255,255,255,.82)}
+.big{font:300 clamp(54px,8.6vw,132px)/.88 var(--disp);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.mid{font:300 clamp(26px,2.9vw,42px)/1.02 var(--disp);letter-spacing:-.01em}
+.rv{transition:transform .9s cubic-bezier(.2,.7,.1,1),opacity .9s}.pre{transform:translateY(34px);opacity:.25}
+.m{transition:transform .5s cubic-bezier(.2,.7,.1,1)}.m.lift:hover{transform:translateY(-4px)}
+
+/* nav */
+.nav{position:fixed;z-index:20;top:var(--g);left:var(--g);right:var(--g);display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.pill{pointer-events:auto;display:flex;align-items:center;gap:14px;background:rgba(20,20,22,.78);backdrop-filter:blur(14px);border-radius:8px;padding:7px 14px 7px 7px;min-height:44px}
+.logo{background:#fff;border-radius:5px;padding:5px 8px;display:flex}.logo svg{height:20px;width:auto}
+.pill a{font:400 11px/1 var(--mono);text-transform:uppercase;text-decoration:none;color:var(--mut);padding:8px 2px}.pill a:hover,.pill a.on{color:var(--ink)}
+.links{display:flex;gap:14px}@media (max-width:980px){.links{display:none}}
+#now{font:400 11px/1 var(--mono);text-transform:uppercase;min-width:9ch}
+.clock{padding-left:14px;font:400 11px/1 var(--mono);text-transform:uppercase}.clock b{font-weight:400;color:var(--mut)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+
+/* hero */
+.hero{padding:var(--g);padding-top:calc(var(--g)*2 + 44px)}
+.cover{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8.4;min-height:340px;background:var(--navy)}
+.cover video{width:100%;height:100%;object-fit:cover;display:block;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.16) translate(-2.5%,-1.5%)}}
+.cover .orb{position:absolute;width:26vw;height:26vw;border-radius:50%;background:radial-gradient(circle,rgba(59,118,255,.55),transparent 65%);left:8%;top:10%;filter:blur(30px);animation:fl 9s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(8vw,6vw) scale(1.2)}}
+.ttl{padding:22px calc(var(--g)*2) 0;display:grid;gap:10px}
+.ttl h1{font:300 clamp(46px,9vw,150px)/.9 var(--disp);letter-spacing:-.03em}
+.ttl h1 i{font-style:normal;color:var(--mut);display:block}
+.meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
+.draft{color:var(--hot)}
+.intro{padding:26px calc(var(--g)*2) 0;display:grid;gap:14px}
+
+/* ticker */
+.tick{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);margin-top:clamp(40px,6vw,80px);padding:16px 0}
+.tick div{display:inline-block;animation:tk 46s linear infinite;font:300 clamp(26px,3.6vw,52px)/1 var(--disp)}
+.tick span{color:var(--mut);margin:0 .5em}.tick em{font-style:normal;color:var(--hot);margin:0 .5em}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* formats */
+.fmt{padding:0 var(--g)}.fmt ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.fmt li{display:grid;grid-template-columns:minmax(74px,10vw) 1fr minmax(120px,26vw);gap:16px;align-items:center;padding:16px 8px;border-bottom:1px solid var(--line);cursor:default;transition:background .3s,padding .3s}
+.fmt li:hover{background:var(--panel);padding-left:20px}
+.fmt .pc{font:300 clamp(34px,4.6vw,68px)/.9 var(--disp);font-variant-numeric:tabular-nums}
+.fmt h3{font:400 clamp(19px,2vw,28px)/1.1 var(--disp)}.fmt p{color:var(--mut);font-size:15px}
+.fmt .up{display:inline-block;font:500 9px/1 var(--mono);text-transform:uppercase;color:var(--hot);border:1px solid var(--hot);border-radius:99px;padding:4px 8px;margin-left:8px;vertical-align:middle}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}.bar b{display:block;height:100%;background:var(--blue);border-radius:99px;width:var(--w);transition:width 1.4s cubic-bezier(.2,.7,.1,1)}
+.pre .bar b,.fmt li.z .bar b{width:0}
+@media (max-width:640px){.fmt li{grid-template-columns:70px 1fr}.bar{grid-column:1/-1}}
+.src{padding:14px calc(var(--g)*2) 0;color:var(--mut);font-size:13px;max-width:92ch}
+
+/* lists */
+ul.ck{list-style:none;margin:0;padding:0;display:grid;gap:9px}ul.ck li{padding-left:20px;position:relative}ul.ck li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:currentColor}
+
+/* calc */
+.calc{padding:0 var(--g)}.cbox{border-radius:var(--r);background:var(--panel);display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+@media (max-width:900px){.cbox{grid-template-columns:1fr}}
+.cl{padding:clamp(18px,2.4vw,34px);display:grid;gap:22px;align-content:start}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{font:400 12px/1 var(--mono);text-transform:uppercase;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:99px;padding:11px 16px;cursor:pointer;transition:.25s}
+.seg button:hover{color:var(--ink);border-color:var(--mut)}.seg button[aria-pressed=true]{background:var(--ink);color:#000;border-color:var(--ink)}
+.price{font:300 clamp(60px,9vw,140px)/.86 var(--disp);letter-spacing:-.03em;font-variant-numeric:tabular-nums}.price small{font-size:.26em;letter-spacing:0;color:var(--mut);margin-left:.3em}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;border-top:1px solid var(--line);padding-top:18px}
+.kv b{display:block;font:300 clamp(24px,2.5vw,36px)/1 var(--disp);font-variant-numeric:tabular-nums;margin-top:8px}.kv .win b{color:var(--hot)}
+.cr{background:var(--navy);padding:clamp(18px,2.4vw,34px);display:grid;gap:16px;align-content:start;position:relative;overflow:hidden}
+.cr img{position:absolute;right:-8%;bottom:-10%;width:62%;opacity:.9;border-radius:50%;animation:bob 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0) scale(1)}50%{transform:translateY(-14px) rotate(-3deg) scale(1.04)}}
+.cr ul{position:relative}.cr h3{font:300 clamp(30px,3.4vw,50px)/1 var(--disp);position:relative}
+.cr .lab{color:rgba(255,255,255,.7)}
+
+/* tables */
+.tw{margin:var(--g) var(--g) 0;border-radius:var(--r);background:var(--panel);overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:300 26px/1 var(--disp)}thead small{display:block;font:400 10px/1.3 var(--mono);text-transform:uppercase;color:var(--mut);margin-top:6px}
+tbody th{font-weight:400;color:var(--mut);width:40%}tr.g th{font:400 10px/1 var(--mono);text-transform:uppercase;color:var(--blue);background:#0f0f11;padding-top:18px}
+td.y{color:var(--blue)}td.n{color:#55555a}tr.sum td,tr.sum th{font:300 24px/1 var(--disp);color:var(--ink)}tr.win td{color:var(--hot);font:300 24px/1 var(--disp)}tr.win td span{display:block;font:400 11px/1 var(--mono);margin-top:6px}
+tbody tr:hover td,tbody tr:hover th{background:rgba(255,255,255,.025)}tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+
+.ph{border:1px dashed #4a4a50;border-radius:6px;padding:9px 11px;font:400 11px/1.5 var(--mono);color:var(--mut)}
+.next{padding:clamp(70px,10vw,140px) calc(var(--g)*2) 30px;display:grid;gap:14px}
+.next a.tel{font:300 clamp(44px,8.6vw,140px)/.9 var(--disp);letter-spacing:-.03em;text-decoration:none;transition:color .3s}.next a.tel:hover{color:var(--hot)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px calc(var(--g)*2);border-top:1px solid var(--line);margin-top:40px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pic video{transform:none!important}.pre{transform:none;opacity:1}}
+
+/* Concept: Kun = day. One circle from the logo is the sun; it crosses the page as you scroll, light = attention. */
+:root{--sun:#ff7a1a}
+#sun{position:fixed;z-index:0;left:0;top:0;width:clamp(90px,11vw,170px);aspect-ratio:1;border-radius:50%;background:var(--sun);box-shadow:0 0 90px 20px color-mix(in srgb,var(--sun) 45%,transparent);pointer-events:none;will-change:transform;transform:translate(58vw,62vh)}
+#iris{position:fixed;inset:0;z-index:40;background:var(--sun);clip-path:circle(0 at 50% 50%);pointer-events:none}
+#iris.go{transition:clip-path .55s cubic-bezier(.6,0,.2,1);clip-path:circle(150vmax at var(--ix,50%) var(--iy,50%))}
+#iris.out{transition:opacity .45s;opacity:0}
+main{position:relative;z-index:1}main[hidden]{display:none}
+.lab b{color:var(--sun);font-weight:400}
+.top{padding:26px calc(var(--g)*2) 0;display:flex;flex-direction:column;gap:18px}
+.cover.ill{aspect-ratio:16/8.2}.cover.ill img,.cover.ill video{width:100%;height:100%;object-fit:cover;animation:kb 26s ease-in-out infinite alternate}
+.pimg{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;margin-bottom:8px}.pimg img,.pimg video{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}.split>div:hover .pimg img,.split>div:hover .pimg video{transform:scale(1.05)}
+.slot .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}.card:hover .slot .bg{transform:scale(1.04)}
+.slot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,24,.86) 0%,rgba(6,10,24,.5) 38%,transparent 66%)}.slot .in{z-index:1}
+.top h1{font:300 clamp(52px,10.5vw,176px)/.88 var(--disp);letter-spacing:-.035em;max-width:14ch}
+.top h1 i{font-style:normal;color:var(--mut)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:clamp(40px,6vw,80px) var(--g) 0}
+.split>div{display:grid;gap:10px;align-content:start}.split>div>p{padding:0 8px}
+.split .mid i{font-style:normal;color:var(--mut)}
+@media (max-width:700px){.split{grid-template-columns:1fr}}
+.flt{display:flex;gap:6px;flex-wrap:wrap;padding:clamp(36px,5vw,64px) calc(var(--g)*2) 18px;align-items:center}
+.flt .lab{margin-right:10px}
+.work{display:grid;gap:clamp(28px,4vw,56px);padding:0 var(--g)}
+.card{display:block;text-decoration:none;color:inherit;transition:opacity .35s,filter .35s}
+.work:has(.card:hover) .card:not(:hover){opacity:.38;filter:saturate(.4)}
+.cov{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8.2;min-height:300px;background:var(--c);display:flex;justify-content:center;align-items:center;gap:clamp(12px,3vw,48px)}
+.cov::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,-40%),rgba(255,255,255,.28),transparent 70%);pointer-events:none;transition:opacity .3s}
+.phn{flex:none;width:clamp(120px,19%,280px);aspect-ratio:390/740;border-radius:clamp(14px,2vw,30px);overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.35);outline:clamp(3px,.5vw,7px) solid #0b0b0c}
+.phn:nth-child(1){transform:translateY(9%) rotate(-3deg)}.phn:nth-child(2){width:clamp(140px,23%,330px);transform:translateY(-3%)}.phn:nth-child(3){transform:translateY(12%) rotate(3deg)}
+.phn img{width:100%;display:block;animation:read 14s ease-in-out infinite alternate}
+.phn:nth-child(2) img{animation-duration:18s;animation-delay:-4s}.phn:nth-child(3) img{animation-delay:-8s}
+@keyframes read{from{transform:translateY(0)}to{transform:translateY(-12%)}}
+.cap{display:flex;justify-content:space-between;gap:16px;padding:12px 8px 0;align-items:flex-start}
+.cap h3{font:400 clamp(20px,2.2vw,30px)/1.1 var(--disp)}.cap p{font:300 clamp(20px,2.2vw,30px)/1.1 var(--disp);color:var(--mut)}
+.cap .lab{white-space:nowrap;padding-top:8px}
+.slot{border-radius:var(--r);aspect-ratio:16/7;min-height:200px;display:grid;place-items:center;position:relative;overflow:hidden}
+.slot .ring{position:absolute;width:38%;aspect-ratio:1;border-radius:50%;border:1px dashed #4a4a50;right:8%;top:50%;transform:translateY(-50%);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.slot .in{position:absolute;left:clamp(16px,2.4vw,32px);bottom:clamp(16px,2.4vw,32px);display:grid;gap:8px;max-width:60%}
+.half{padding:clamp(60px,9vw,120px) calc(var(--g)*2) 24px;display:grid;gap:14px}
+/* case */
+.chead{padding:calc(var(--g)*2 + 44px) var(--g) 0}
+.chead .cov{aspect-ratio:16/8.6}
+.cttl{padding:22px calc(var(--g)*2) 0;display:grid;gap:8px}
+.cttl h1{font:400 clamp(26px,3vw,40px)/1.05 var(--disp)}.cttl p.idea{font:300 clamp(26px,3vw,40px)/1.05 var(--disp);color:var(--mut);max-width:26ch}
+.shots{display:grid;gap:var(--g);padding:0 var(--g);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.shot{border-radius:var(--r);background:var(--c);padding:clamp(24px,5vw,64px) 12px;display:grid;place-items:center;overflow:hidden}
+.shot .phn{width:min(300px,74%);transform:none!important;aspect-ratio:390/780}
+.shot .phn img{animation-duration:16s}
+.res{display:grid;gap:var(--g);padding:0 var(--g);grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.res>div{border-radius:var(--r);background:var(--c);color:var(--k);min-height:260px}
+.res .lab,.res .tx{color:inherit;opacity:.8}
+.nextup{display:block;text-decoration:none;padding:clamp(70px,10vw,140px) calc(var(--g)*2) 20px}
+.nextup .big{transition:color .3s}.nextup:hover .big{color:var(--sun)}
+.back{position:fixed;left:var(--g);bottom:var(--g);z-index:20;font:400 11px/1 var(--mono);text-transform:uppercase;text-decoration:none;background:rgba(20,20,22,.78);backdrop-filter:blur(14px);padding:14px 16px;border-radius:8px}
+.back:hover{color:var(--sun)}
+
+@media (prefers-reduced-motion:reduce){#sun{transition:none}.phn img,.slot .ring{animation:none!important}}
+</style></head><body>
+<div id="sun" aria-hidden="true"></div><div id="iris" aria-hidden="true"></div>
+
+<div class="nav"><div class="pill">
+<a href="#/" aria-label="Kun.uz, к работам" style="padding:0"><span class="logo"><svg role="img" aria-label="Kun.uz" viewBox="0 0 92 37" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="73.761" cy="18.4326" rx="18.2395" ry="18.4326" fill="#0C2F75"/><ellipse cx="49.8615" cy="24.7882" rx="1.88685" ry="1.90682" fill="#0C2F75"/><path fill-rule="evenodd" clip-rule="evenodd" d="M45.7775 10.5828H41.4652V19.9003L34.9496 10.4773H30.961V26.6958H35.2838L35.2316 17.9165L41.7993 26.8224H45.7775V10.5828ZM8.32191 18.4755L14.5764 26.6956H9.14679L4.48986 20.1322H4.3228V26.6956H0V10.5826H4.3228V17.2937H4.43765L8.83354 10.5826H13.8246L8.32191 18.4755ZM22.0112 27.0966C17.8554 27.0966 14.9945 24.3425 14.9945 20.3644V10.5826H19.3173V20.3749C19.3173 22.0105 20.4345 23.1395 22.0112 23.1395C23.5983 23.1395 24.7155 22.0105 24.7155 20.3855V10.5826H29.0383V20.3644C29.0383 24.3425 26.1774 27.0966 22.0112 27.0966Z" fill="#0C2F75"/><path fill-rule="evenodd" clip-rule="evenodd" d="M60.2129 20.3643C60.2129 24.3424 63.0739 27.0965 67.2296 27.0965C71.3958 27.0965 74.2568 24.3424 74.2568 20.3643V10.5825H69.934V20.3854C69.934 22.0104 68.8167 23.1395 67.2296 23.1395C65.6529 23.1395 64.5357 22.0104 64.5357 20.3748V10.5825H60.2129V20.3643ZM81.8694 14.4657L75.2181 26.6955H88.4893V22.8018H82.3392L88.9592 10.5825H76.4711V14.4657H81.8694Z" fill="white"/></svg></span></a>
+<span id="now">Работы</span>
+<nav class="links" aria-label="Разделы"><a href="#/">Работы</a><a href="#/blogs">Блоги компаний: условия</a><a href="#/contacts">Контакты</a></nav>
+</div><div class="pill clock"><span id="clk">00:00</span>&nbsp;<b>Ташкент</b></div></div>
+
+<main data-view="home">
+<header class="hero"><div class="cover ill"><video autoplay muted loop playsinline preload="auto" poster="ill/city.jpg" aria-label="Оранжевый круг встаёт над полосой синих прямоугольников; один из них горит оранжевым"><source src="ill/city.mp4" type="video/mp4"></video></div></header>
+<header class="top">
+<p class="lab">Kun.uz для брендов</p>
+<h1>Kun значит день. <i>Мы даём бренду место в дне страны</i></h1>
+<p class="tx">Каждый день Узбекистан читает и смотрит Kun.uz. Здесь собраны работы, в которых бренд становится частью этого дня: материалы, которые читают, и видео, которые смотрят.</p>
+<p class="lab draft">Черновик раздела. Цифры результатов добавим после согласования с клиентами</p>
+</header>
+<div class="split">
+<div><div class="pimg"><img src="ill/table.jpg" alt="Сетка одинаковых синих страниц; внутри оранжевого круга страницы светлеют"></div><p class="lab"><b>●</b> Диджитал</p><p class="mid">Блоги компаний, статьи, интерактивы, сайты. <i>Бренд, который читают</i></p></div>
+<div><div class="pimg"><video autoplay muted loop playsinline preload="auto" poster="ill/studio.jpg" aria-label="Пять кадров в ряд; луч сходится в оранжевый круг в центральном кадре"><source src="ill/studio.mp4" type="video/mp4"></video></div><p class="lab"><b>●</b> Продакшн</p><p class="mid">Документальные фильмы, реклама, PR-видео, социальные и ESG-проекты. <i>Бренд, который смотрят</i></p></div>
+</div>
+<div class="flt"><span class="lab">Работы</span><div class="seg" id="flt"><button data-v="all" aria-pressed="true">Все</button><button data-v="digital" aria-pressed="false">Диджитал</button><button data-v="prod" aria-pressed="false">Продакшн</button><button data-v="blog" aria-pressed="false">Блоги</button><button data-v="interactive" aria-pressed="false">Интерактивы</button><button data-v="doc" aria-pressed="false">Документальные</button><button data-v="ad" aria-pressed="false">Реклама</button><button data-v="esg" aria-pressed="false">Социальные и ESG</button></div></div>
+<div class="work" id="work"></div>
+<section class="half" id="s-contacts-home"><p class="lab">Дальше</p><h2 class="st">Следующим в этой ленте <i>может быть ваш бренд</i></h2><p class="tx">Условия и тарифы корпоративных блогов собраны на отдельной странице.</p><p><a class="lab" style="color:var(--sun);font-size:13px" href="#/blogs">Блоги компаний: условия и тарифы →</a></p></section>
+</main>
+
+<main data-view="case" hidden><div id="case"></div></main>
+
+<main data-view="blogs" class="srv" hidden>
+<header class="hero" style="padding-bottom:0"><div class="cover ill"><img src="ill/desk.jpg" alt="Строки текста из синих полос; в конце последней стоит оранжевая точка"></div></header>
+<div class="ch" style="padding-top:26px"><p class="lab">Блоги компаний</p><h2 class="st">Редакция пишет о том, <i>в чём разбирается ваша компания</i></h2><p class="tx">Темы выбираем вместе, материалы готовят журналисты Kun.uz, показываем на сайте и в соцсетях. Ниже аудитория, форматы, состав тарифов и цены.</p><p class="lab draft">Черновик. Цены предварительные</p></div>
+<section id="s-aud">
+<div class="ch rv"><p class="lab">Аудитория</p><h2 class="st">Kun.uz читают на сайте <i>и во всех основных соцсетях</i></h2></div>
+<div class="mos">
+<div class="m m3 lift"><div class="pad"><p class="lab">Сайт</p><div><p class="big" data-c="15.3">15,3</p><p class="tx">млн читателей с начала 2026 года</p></div></div></div>
+<div class="m m3 lift"><div class="pad"><p class="lab">Instagram</p><div><p class="big" data-c="8.3">8,3</p><p class="tx">млн подписчиков</p></div></div></div>
+<div class="m m3 lift"><div class="pad"><p class="lab">YouTube</p><div><p class="big" data-c="4.2">4,2</p><p class="tx">млн подписчиков</p></div></div></div>
+<div class="m m3 lift"><div class="pad"><p class="lab">Telegram</p><div><p class="big" data-c="1.27" data-d="2">1,27</p><p class="tx">млн подписчиков</p></div></div></div>
+</div>
+<p class="src">Сайт: GA4, 1.01-10.11.2026. Соцсети: открытые счётчики основных аккаунтов Kun.uz на 1 декабря 2026.</p>
+</section><section id="s-formats">
+<div class="ch rv"><p class="lab">Форматы</p><h2 class="st">Что компании публикуют <i>в корпоративных блогах</i></h2><p class="tx">Мы разобрали 52,7 тысячи публикаций 314 корпоративных блогов в России за 2024-2026 годы. Процент показывает долю формата. Набор для вашего блога подбираем под задачи компании.</p></div>
+<div class="fmt"><ul>
+<li><span class="pc">22%</span><div><h3>Инструкции и разборы «как сделать» <span class="up">читают чаще среднего</span></h3><p>Пошагово объясняют, как решить задачу читателя</p></div><div class="bar"><b style="--w:100%"></b></div></li>
+<li><span class="pc">18%</span><div><h3>Познавательные материалы и истории</h3><p>Объясняют, как устроены вещи, технологии и отрасль</p></div><div class="bar"><b style="--w:82%"></b></div></li>
+<li><span class="pc">15%</span><div><h3>Новости и изменения в отрасли</h3><p>Что изменилось в правилах и на рынке и что это значит для читателя</p></div><div class="bar"><b style="--w:68%"></b></div></li>
+<li><span class="pc">11%</span><div><h3>Мнения и интервью экспертов <span class="up">читают чаще среднего</span></h3><p>Специалист компании говорит от первого лица</p></div><div class="bar"><b style="--w:50%"></b></div></li>
+<li><span class="pc">10%</span><div><h3>Опыт компании и клиентов</h3><p>Как компания решила задачу: шаги, ошибки, результат</p></div><div class="bar"><b style="--w:45%"></b></div></li>
+<li><span class="pc">10%</span><div><h3>Новости компании, продукты, события</h3><p>Запуски, обновления и мероприятия</p></div><div class="bar"><b style="--w:45%"></b></div></li>
+<li><span class="pc">6%</span><div><h3>Подборки и сравнения <span class="up">читают чаще среднего</span></h3><p>Помогают выбрать из нескольких вариантов</p></div><div class="bar"><b style="--w:27%"></b></div></li>
+<li><span class="pc">5%</span><div><h3>Люди, работа и карьера <span class="up">читают чаще среднего</span></h3><p>Команда, профессии, зарплаты, условия работы</p></div><div class="bar"><b style="--w:23%"></b></div></li>
+<li><span class="pc">3%</span><div><h3>Исследования и данные</h3><p>Собственные цифры компании, опросы и расчёты</p></div><div class="bar"><b style="--w:14%"></b></div></li>
+</ul></div>
+<p class="src">Анализ Kun.uz: публикации с января 2024 по ноябрь 2026 года на трёх площадках с корпоративными блогами. Формат определён автоматически по заголовку. Доли посчитаны по 27,3 тысячи публикаций, где формат определился. Отметка стоит там, где формат собирает больше просмотров, чем типичная публикация, на обеих площадках с открытыми счётчиками.</p>
+</section><section id="s-inside">
+<div class="ch rv"><p class="lab">Внутри материала</p><h2 class="st">Статья, из которой <i>можно сразу перейти к делу</i></h2><p class="tx">В материал встраиваются блоки компании. Читатель дочитал до нужного места и может посмотреть продукт, оставить заявку или посчитать свой случай.</p></div>
+<div class="mos">
+<div class="m m4 lift navy"><div class="pad"><p class="lab">Во всех тарифах</p><div><h3 class="mid">Продуктовый блок</h3><p class="tx">Карточка продукта компании внутри текста со ссылкой с меткой.</p></div></div></div>
+<div class="m m6 lift"><div class="pad"><p class="lab">Бизнес и Лидер</p><div><h3 class="mid">Сервис компании внутри статьи</h3><p class="tx">Форма заявки, запись или виджет. Читателю не нужно искать нужную страницу на сайте компании.</p></div></div></div>
+<div class="m m6 lift wh"><div class="pad"><p class="lab">Бизнес: 1 за 3 месяца. Лидер: 1 в месяц</p><div><h3 class="mid">Интерактив</h3><p class="tx">Калькулятор, тест или опрос. Читатель подставляет свои данные и получает ответ для своей ситуации.</p></div></div></div>
+</div></section><section id="s-tariffs">
+<div class="ch rv"><p class="lab">Тарифы</p><h2 class="st">Три тарифа. <i>Чем дольше договор, тем ниже цена месяца</i></h2><p class="tx">Выберите тариф и срок: цена, выгода и состав пересчитаются.</p></div>
+<div class="calc"><div class="cbox">
+<div class="cl">
+<div><p class="lab" style="margin-bottom:10px">Тариф</p><div class="seg" id="sT"><button data-v="start" aria-pressed="false">Старт</button><button data-v="biz" aria-pressed="true">Бизнес</button><button data-v="lead" aria-pressed="false">Лидер</button></div></div>
+<div><p class="lab" style="margin-bottom:10px">Срок договора</p><div class="seg" id="sM"><button data-v="3" aria-pressed="false">3 месяца</button><button data-v="6" aria-pressed="false">6 месяцев</button><button data-v="12" aria-pressed="true">12 месяцев</button></div></div>
+<div><p class="lab" style="margin-bottom:12px">В месяц</p><p class="price"><span id="pM">44,3</span><small>млн сум</small></p></div>
+<div class="kv" aria-live="polite">
+<div><p class="lab">За весь срок</p><b id="pT">531,6 млн</b></div>
+<div class="win"><p class="lab">Выгода за срок</p><b id="pS">176,4 млн, 25%</b></div>
+<div><p class="lab">Те же услуги по прайсу</p><b id="pR">240,2 млн в месяц</b></div>
+<div class="win"><p class="lab">Выгода к прайсу</p><b id="pD">82%</b></div>
+</div>
+</div>
+<div class="cr"><p class="lab">Интерактив</p><h3 id="tN">Бизнес</h3><ul class="ck" id="tL"></ul></div>
+</div></div>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>Старт<small>Базовый тариф</small></th><th>Бизнес<small>Для заметного присутствия</small></th><th>Лидер<small>Для максимального эффекта</small></th></tr></thead>
+<tbody>
+<tr class="g"><th colspan="4">Материалы и площадки</th></tr>
+<tr><th scope="row">Материалов редакции в месяц</th><td>1</td><td>2</td><td>4</td></tr>
+<tr><th scope="row">Языки</th><td>узбекский, русский</td><td>узбекский, русский, английский</td><td>узбекский, русский, английский</td></tr>
+<tr><th scope="row">Публикация на сайте Kun.uz</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Анонс в Telegram-каналах Kun.uz</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Публикация в Instagram и Facebook</th><td class="n">нет</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Видео до 3 минут на YouTube-канале</th><td class="n">нет</td><td class="n">нет</td><td>1 в месяц</td></tr>
+<tr class="g"><th colspan="4">Узнаваемость</th></tr>
+<tr><th scope="row">Страница блога компании с логотипом</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Карточка в блоке «Блоги компаний» на главной</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Баннер блога над шапкой сайта</th><td class="n">нет</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Баннерные показы в месяц: 1 миллион на каждый материал</th><td>1 миллион</td><td>2 миллиона</td><td>4 миллиона</td></tr>
+<tr class="g"><th colspan="4">Внутри материала</th></tr>
+<tr><th scope="row">Продуктовый блок компании в материале</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Сервис компании внутри статьи: форма заявки, запись, виджет</th><td class="n">нет</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Интерактив: калькулятор, тест или опрос</th><td class="n">нет</td><td>1 за 3 месяца</td><td>1 в месяц</td></tr>
+<tr class="g"><th colspan="4">Старт и отчётность</th></tr>
+<tr><th scope="row">Рубрики и план тем на сезон</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Дашборд: охват и прочтения по площадкам</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><th scope="row">Переходы на сайт компании по ссылкам с метками</th><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+</tbody></table></div>
+
+<div class="ch rv"><p class="lab">Выгода</p><h2 class="st">Сколько те же услуги стоят <i>по прайс-листу</i></h2><p class="tx">Суммы в миллионах сум за месяц, если покупать услуги по отдельности.</p></div>
+<div class="tw" style="margin-top:0"><table>
+<thead><tr><th></th><th>Старт<small>1 материал</small></th><th>Бизнес<small>2 материала</small></th><th>Лидер<small>4 материала и видео</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">Подготовка материалов и перевод</th><td>5,8</td><td>15,4</td><td>30,8</td></tr>
+<tr><th scope="row">Публикация на сайте с анонсом в Telegram</th><td>50,8</td><td>119,4</td><td>238,8</td></tr>
+<tr><th scope="row">Instagram и Facebook</th><td class="n">нет</td><td>39,4</td><td>78,8</td></tr>
+<tr><th scope="row">Баннерные показы</th><td>33</td><td>66</td><td>132</td></tr>
+<tr><th scope="row">Видео и размещение на YouTube</th><td class="n">нет</td><td class="n">нет</td><td>44,8</td></tr>
+<tr class="sum"><th scope="row">Итого по прайс-листу</th><td>89,6</td><td>240,2</td><td>525,2</td></tr>
+<tr class="sum"><th scope="row">Цена тарифа при договоре на 12 месяцев</th><td>25</td><td>44,3</td><td>120</td></tr>
+<tr class="win"><th scope="row">Выгода в месяц</th><td>64,6 млн<span>72%</span></td><td>195,9 млн<span>82%</span></td><td>405,2 млн<span>77%</span></td></tr>
+</tbody></table></div>
+<p class="src">Цены предварительные и требуют утверждения. Расчёт по прайс-листу Kun.uz от 15 октября 2026 года; страница блога, продуктовые блоки, сервисы внутри статьи, интерактив и дашборд в расчёт не включены. Оплата помесячно. Разовая тема без подписки: 45 млн сум. Условия, цену и объём распространения при долгосрочной работе обсуждаем отдельно.</p>
+</section><section id="s-start">
+<div class="ch rv"><p class="lab">Запуск</p><h2 class="st">До договора вы уже видите, <i>как будет выглядеть блог</i></h2></div>
+<div class="mos">
+<div class="m m3 lift"><div class="pad"><p class="lab">01</p><div><h3 class="mid">Изучим</h3><p class="tx">Разберём продукты компании и то, что о них уже пишут и ищут.</p></div></div></div>
+<div class="m m3 lift"><div class="pad"><p class="lab">02</p><div><h3 class="mid">Предложим</h3><p class="tx">Составим рубрики и план тем на сезон с примерами заголовков.</p></div></div></div>
+<div class="m m3 lift"><div class="pad"><p class="lab">03</p><div><h3 class="mid">Покажем</h3><p class="tx">Соберём демо страницы блога с вашим логотипом.</p></div></div></div>
+<div class="m m3 lift navy"><div class="pad"><p class="lab">04</p><div><h3 class="mid">Дадим цифры</h3><p class="tx">Откроем дашборд: охват, прочтения и переходы по каждому материалу.</p></div></div></div>
+</div></section>
+</main>
+
+<main data-view="contacts" hidden>
+<section class="next" style="padding-top:calc(var(--g)*2 + 120px)"><p class="lab">Контакты</p><h2 class="st">Обсудим день <i>вашего бренда</i></h2>
+<a class="tel" href="tel:+998781137733">+998 78 113 77 33</a><p class="ph" style="max-width:520px">[Почта и имя менеджера]</p></section>
+</main>
+<footer><span class="lab">«WEB EXPERT» МЧЖ, Ташкент, улица Новза, 12</span><span class="lab">Kun.uz, 2026</span></footer>
+
+<script>
+(function(){
+var CASES=[{"id": "payme-travel", "brand": "payme", "col": "#00b3b3", "ink": "#001b1c", "kind": "Блог компании", "types": ["blog", "article"], "year": "2026", "title": "Куда поехать из Узбекистана в 2026 году", "idea": "Гид по 30 странам, из которого можно сразу купить билет", "url": "https://kun.uz/ru/news/2026/08/12/kuda-poyexat-iz-uzbekistana-v-2026-godu", "cover": ["travel_quick", "travel_top", "travel_flights"], "brief": ["Планировать поездку стало сложнее: правила въезда меняются, а цена одной и той же поездки зависит от сезона и маршрута. payme travel нужно было показать, что билеты можно купить в привычном приложении.", "Редакция собрала гид по 30 странам, разложенный по бюджету. Внутри направлений стоят блоки payme travel с рейсами, ценами и кешбэком."], "ch": [["Гид", "Тридцать стран, разложенных по бюджету", "Читатель начинает с вопроса «сколько у меня денег» и за один переход попадает к нужной стране: виза, дорога, цены, что посмотреть.", ["travel_top", "travel_quick"]], ["Продукт внутри материала", "Билет виден там, где читатель решил ехать", "Блок payme travel стоит сразу после описания страны: маршрут, цена, кешбэк и кнопка. Он продолжает текст, а не прерывает его.", ["travel_block", "travel_flights"]]], "facts": [["30", "стран в одном гиде"], ["3", "языка: узбекский, русский, английский"], ["3", "бюджета: до $1000, до $2000 и выше"]]}, {"id": "domo-gas", "brand": "DOMO", "col": "#2d74e6", "ink": "#ffffff", "kind": "Блог компании", "types": ["blog", "interactive"], "year": "2026", "title": "22 тысячи летом и 550 тысяч зимой: от чего зависит плата за газ", "idea": "Данные 3,8 млн счётчиков стали картой и калькулятором", "url": "https://kun.uz/ru/news/2026/11/07/22-tysyachi-letom-i-550-tysyach-zimoy-ot-chego-zavisit-plata-za-gaz-59690", "cover": ["gas_map", "gas_top", "gas_calc"], "brief": ["Счёт за газ зимой удивляет почти каждую семью, но мало кто понимает, из чего он складывается. У DOMO есть данные, которые отвечают на этот вопрос.", "Kun.uz вместе с DOMO разобрал потребление газа по 3,8 млн счётчиков за 12 месяцев. В частных домах зимний расход оказался в 25 раз выше летнего."], "ch": [["Данные", "Исследование, которого не было ни у одного издания", "Материал построен на собственных данных компании. Читатель получает цифры по стране, а бренд выступает источником знания.", ["gas_top"]], ["Карта и калькулятор", "Каждый читатель находит в статье свой дом", "Карта показывает расход по областям. Калькулятор «Экономен ли ваш дом» сравнивает расход читателя с похожими домами.", ["gas_map", "gas_calc"]], ["Продукт внутри материала", "Из вывода сразу в приложение", "После расчёта стоит блок DOMO: точное место дома в рейтинге доступно в приложении.", ["gas_domo"]]], "facts": [["3,8 млн", "счётчиков в исследовании"], ["12", "месяцев данных"], ["×25", "зимний расход газа к летнему"]]}, {"id": "payme-ev", "brand": "payme", "col": "#101114", "ink": "#ffffff", "kind": "Блог компании", "types": ["blog", "interactive"], "year": "2026", "title": "Сколько стоит зарядка электромобиля и когда она окупится", "idea": "Калькулятор считает расходы под машину читателя", "url": "https://kun.uz/ru/news/2026/10/23/skolko-stoit-zaryadka-elektromobilya-i-kogda-ona-okupitsya", "cover": ["ev_calc", "ev_top", "ev_block"], "brief": ["Электромобилей в стране становится больше, а понятного ответа на вопрос «сколько стоит километр» не было. payme хотел говорить с владельцами машин о платежах за свет.", "Редакция посчитала стоимость зарядки дома и на станции и встроила в статью калькулятор. Дома 100 км на BYD Song Plus EV обходятся примерно в 18 400 сумов, это в 5 раз дешевле бензина."], "ch": [["Вопрос", "Сколько стоят 100 километров", "Статья сразу отвечает цифрой и сравнивает её с бензином и метаном.", ["ev_top", "ev_text"]], ["Калькулятор", "Читатель выбирает свою машину и пробег", "Дальше вся статья пересчитывается под него: стоимость дома, на быстрой станции и на бензине.", ["ev_calc"]], ["Продукт внутри материала", "Оплата света появляется в момент расчёта", "Блок payme стоит под результатом калькулятора, когда читатель уже думает о счёте за электричество.", ["ev_block"]]], "facts": [["×5", "дешевле бензина при зарядке дома"], ["6", "моделей и своя машина в калькуляторе"], ["4", "способа заправки в сравнении"]]}],SLOTS=[["Документальный фильм", "doc", "История компании или отрасли, снятая как кино"], ["Реклама", "ad", "Ролик, который смотрят до конца"], ["PR-видео", "pr", "Запуск, событие или первое лицо компании в кадре"], ["Социальный и ESG-проект", "esg", "То, что бренд делает для людей и города"]],VID={doc:1,pr:1};
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))},E=function(id){return document.getElementById(id)};
+function ck(){try{E('clk').textContent=new Intl.DateTimeFormat('ru-RU',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Tashkent'}).format(new Date())}catch(e){}}ck();setInterval(ck,20000);
+function ph(n,alt){return '<div class="phn"><img src="shots/'+n+'.jpg" alt="'+(alt||'')+'" loading="lazy"></div>'}
+// work list
+function card(c){return '<a class="card" data-t="digital '+c.types.join(' ')+'" href="#/work/'+c.id+'" style="--c:'+c.col+'"><div class="cov">'+c.cover.map(function(s){return ph(s,'Экран материала: '+c.title)}).join('')+'</div><div class="cap"><div><h3>'+c.brand+'</h3><p>'+c.idea+'</p></div><span class="lab">'+c.kind+', '+c.year+'</span></div></a>'}
+function slot(s){return '<div class="card" data-t="prod '+s[1]+'"><div class="slot">'+(VID[s[1]]?'<video class="bg" autoplay muted loop playsinline preload="metadata" poster="ill/'+s[1]+'.jpg"><source src="ill/'+s[1]+'.mp4" type="video/mp4"></video>':'<img class="bg" src="ill/'+s[1]+'.jpg" alt="" loading="lazy">')+'<div class="in"><p class="lab"><b>●</b> Место для кейса</p><h3 class="mid">'+s[0]+'</h3><p class="tx">'+s[2]+'</p></div></div><div class="cap"><div><h3>Продакшн</h3><p>Здесь появится первая работа</p></div><span class="lab">Скоро</span></div></div>'}
+var W=E('work');W.innerHTML=card(CASES[0])+slot(SLOTS[0])+card(CASES[1])+slot(SLOTS[1])+card(CASES[2])+slot(SLOTS[2])+slot(SLOTS[3]);
+$('#flt button').forEach(function(b){b.addEventListener('click',function(){$('#flt button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});var v=b.dataset.v;$('.card',W).forEach(function(c){c.hidden=!(v==='all'||(' '+c.dataset.t+' ').indexOf(' '+v+' ')>-1)})})});
+W.addEventListener('pointermove',function(e){var c=e.target.closest('.cov');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+// case page
+function renderCase(c){var i=CASES.indexOf(c),n=CASES[(i+1)%CASES.length];
+ E('case').innerHTML='<div class="chead" style="--c:'+c.col+'"><div class="cov">'+c.cover.map(function(s){return ph(s)}).join('')+'</div></div>'
+ +'<div class="cttl"><h1>'+c.brand+'</h1><p class="idea">'+c.idea+'</p><div class="meta"><span class="lab">'+c.kind+'</span><span class="lab">'+c.year+'</span><span class="lab">Материал: «'+c.title+'»</span></div></div>'
+ +'<div class="intro">'+c.brief.map(function(p){return '<p class="tx">'+p+'</p>'}).join('')+'<p><a class="lab" style="color:var(--sun)" href="'+c.url+'" target="_blank" rel="noopener">Открыть материал на Kun.uz →</a></p></div>'
+ +c.ch.map(function(h){return '<div class="ch"><p class="lab">'+h[0]+'</p><h2 class="st">'+h[1]+'</h2><p class="tx">'+h[2]+'</p></div><div class="shots" style="--c:'+c.col+'">'+h[3].map(function(s){return '<div class="shot">'+ph(s,h[1])+'</div>'}).join('')+'</div>'}).join('')
+ +'<div class="ch"><p class="lab">Что внутри</p><h2 class="st">Материал в цифрах</h2></div><div class="res" style="--c:'+c.col+';--k:'+c.ink+'">'+c.facts.map(function(f){return '<div><div class="pad"><p class="lab">Факт о работе</p><div><p class="big">'+f[0]+'</p><p class="tx">'+f[1]+'</p></div></div></div>'}).join('')+'</div>'
+ +'<div class="ch"><p class="lab">Результат</p><h2 class="st">День бренда в цифрах</h2><p class="ph" style="max-width:640px">[Охват по площадкам, прочтения и время чтения. Добавим после согласования с '+c.brand+']</p></div>'
+ +'<a class="nextup" href="#/work/'+n.id+'"><p class="lab">Следующая работа</p><p class="big" style="margin-top:14px">'+n.brand+'</p><p class="mid" style="color:var(--mut)">'+n.idea+'</p></a><a class="back" href="#/">← Все работы</a>'}
+// router with iris
+var views=$('main[data-view]'),names={home:'Работы',blogs:'Условия',contacts:'Контакты',case:'Кейс'};
+function show(){var h=location.hash.replace(/^#\/?/,''),v='home',c=null;
+ if(h.indexOf('work/')===0){c=CASES.filter(function(x){return x.id===h.slice(5)})[0];if(c){v='case';renderCase(c)}}
+ else if(h==='blogs'||h==='contacts')v=h;
+ views.forEach(function(m){m.hidden=m.dataset.view!==v});E('now').textContent=c?c.brand:names[v];
+ $('.links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+(v==='home'||v==='case'?'':v))});
+ scrollTo(0,0);sun()}
+function go(){var ir=E('iris');if(rm){show();return}var s=E('sun').getBoundingClientRect();ir.style.setProperty('--ix',(s.left+s.width/2)+'px');ir.style.setProperty('--iy',(s.top+s.height/2)+'px');ir.className='go';setTimeout(function(){show();ir.className='go out';setTimeout(function(){ir.className=''},460)},560)}
+addEventListener('hashchange',go);
+// the sun: crosses the sky with scroll, dawn to dusk
+function mix(a,b,t){return a.map(function(x,i){return Math.round(x+(b[i]-x)*t)})}
+function sun(){var d=document.documentElement,p=d.scrollHeight>innerHeight?scrollY/(d.scrollHeight-innerHeight):0,el=E('sun'),w=el.offsetWidth;
+ var x=innerWidth*.58+(innerWidth*.37-w)*p,y=innerHeight*.62-Math.sin(Math.PI*p)*innerHeight*.48;
+ var col=p<.5?mix([255,122,26],[255,236,170],p*2):mix([255,236,170],[255,61,46],(p-.5)*2);
+ el.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';document.documentElement.style.setProperty('--sun','rgb('+col.join(',')+')')}
+var tk=false;addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){tk=false;sun()})}},{passive:true});addEventListener('resize',sun);
+// calculator
+var T={start:{n:'Старт',m:{3:33,6:27,12:25},r:89.6,i:'t1',l:['1 материал редакции в месяц','Узбекский и русский','Сайт и анонс в Telegram','1 миллион баннерных показов в месяц','Страница блога с логотипом','Продуктовый блок в материале','Дашборд и переходы на ваш сайт']},
+biz:{n:'Бизнес',m:{3:59,6:47,12:44.3},r:240.2,i:'t2',l:['2 материала редакции в месяц','Узбекский, русский, английский','Сайт, Telegram, Instagram и Facebook','2 миллиона баннерных показов в месяц','Баннер блога над шапкой сайта','Сервис компании внутри статьи','Интерактив: 1 за 3 месяца','Дашборд и переходы на ваш сайт']},
+lead:{n:'Лидер',m:{3:160,6:128,12:120},r:525.2,i:'t3',l:['4 материала редакции в месяц','Узбекский, русский, английский','Сайт, Telegram, Instagram и Facebook','Видео до 3 минут на YouTube каждый месяц','4 миллиона баннерных показов в месяц','Сервис компании внутри статьи','Интерактив: 1 в месяц','Дашборд и переходы на ваш сайт']}};
+var st={t:'biz',m:12},cur=44.3;
+function f(x){var s=(Math.round(x*10)/10).toFixed(1).replace(/\.0$/,'');var p=s.split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ');return p.join(',')}
+function draw(){var t=T[st.t],pm=t.m[st.m],tot=pm*st.m,sv=t.m[3]*st.m-tot,el=document.getElementById('pM'),from=cur,t0=null;cur=pm;
+ if(rm){el.textContent=f(pm)}else{requestAnimationFrame(function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/450);k=1-Math.pow(1-k,3);el.textContent=f(from+(pm-from)*k);if(k<1)requestAnimationFrame(step)})}
+ document.getElementById('pT').textContent=f(tot)+' млн';
+ document.getElementById('pS').textContent=sv>0?f(sv)+' млн, '+Math.round(sv/(t.m[3]*st.m)*100)+'%':'базовая цена';
+ document.getElementById('pR').textContent=f(t.r)+' млн в месяц';
+ document.getElementById('pD').textContent=Math.round((1-pm/t.r)*100)+'%';
+ document.getElementById('tN').textContent=t.n;
+ document.getElementById('tL').innerHTML=t.l.map(function(x){return '<li>'+x+'</li>'}).join('')}
+function seg(id,key,num){$('#'+id+' button').forEach(function(b){b.addEventListener('click',function(){st[key]=num?+b.dataset.v:b.dataset.v;$('#'+id+' button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw()})})}
+seg('sT','t');seg('sM','m',1);draw();
+
+show();
+if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var p;if(e.isIntersecting){p=e.target.play();if(p&&p.catch)p.catch(function(){})}else e.target.pause()})},{rootMargin:'200px'});$('video').forEach(function(x){vo.observe(x)})}
+})();
+</script>
+</body></html>
