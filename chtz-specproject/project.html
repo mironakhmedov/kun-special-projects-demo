@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>От Чирчика до Вены: как устроен завод, который 80 лет делает трансформаторы · Спецпроект Kun.uz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--blue:#0032A0;--navy:#010513;--ink:#111521;--mut:#5A6170;--line:#E3E6EC;--bg:#F6F7F9;--kun:#0C2F75}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px;margin:0 auto;padding:0 24px}
+/* Kun.uz top bar */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.kun{display:flex;align-items:center;gap:2px;font-weight:800;font-size:24px;color:var(--kun);text-decoration:none;letter-spacing:-.5px}
+.kun span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--kun);color:#fff;font-size:15px;margin-left:3px}
+.top .sec{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.top .sp{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mut)}
+.top .sp img{height:30px}
+.ad{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:4px;padding:3px 7px}
+/* hero */
+.hero{position:relative;min-height:88vh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,5,19,0) 30%,rgba(1,5,19,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px;width:100%}
+.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9DB6FF}
+.hero h1{font-size:clamp(36px,5.4vw,72px);line-height:1.04;letter-spacing:-.03em;margin:14px 0 18px;max-width:1000px;font-weight:800}
+.hero p{font-size:20px;line-height:1.5;color:#D7DDEA;max-width:720px;margin:0}
+.hero .by{margin-top:26px;display:flex;align-items:center;gap:14px;font-size:14px;color:#AEB7CB}
+.hero .by img{height:40px}
+/* numbers */
+.nums{background:var(--navy);color:#fff;padding:44px 0}
+.nums .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.nums b{display:block;font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.nums span{display:block;margin-top:8px;font-size:15px;color:#AEB7CB;line-height:1.35}
+/* text */
+.txt .lead{font-size:22px;line-height:1.55;margin:64px 0 18px}
+.txt p{font-size:19px;line-height:1.65;margin:0 0 18px}
+h2.st{font-size:40px;line-height:1.1;letter-spacing:-.025em;margin:0 0 14px;font-weight:800}
+.sub{font-size:18px;color:var(--mut);line-height:1.5;margin:0 0 36px;max-width:760px}
+section.blk{padding:84px 0}
+section.gray{background:var(--bg)}
+.lbl{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+/* video */
+.video{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.video img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.video .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center}
+.video .cap{position:absolute;left:24px;bottom:22px;right:24px;color:#fff;font-size:22px;font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.video .yt{position:absolute;right:18px;top:16px;background:#E62117;color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+/* steps */
+.step{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;padding:42px 0;border-top:1px solid var(--line)}
+.step:nth-child(even) .ph{order:2}
+.step .ph img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+.step .n{font-size:64px;font-weight:800;color:var(--blue);line-height:1;letter-spacing:-.04em}
+.step h3{font-size:28px;line-height:1.15;letter-spacing:-.02em;margin:10px 0 12px}
+.step p{font-size:17px;line-height:1.6;color:#30364A;margin:0}
+.step .eq{margin-top:14px;font-size:14px;color:var(--mut);border-left:3px solid var(--blue);padding-left:12px}
+/* map */
+.regions{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.reg{background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line)}
+.reg h4{font-size:20px;margin:0 0 6px}
+.reg .cs{font-size:15px;color:var(--mut);line-height:1.5;margin:0 0 14px}
+.reg ul{margin:0;padding:0;list-style:none}
+.reg li{font-size:15px;line-height:1.45;padding:8px 0;border-top:1px solid var(--line)}
+.big4400{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;background:var(--blue);color:#fff;border-radius:16px;padding:36px 40px;margin-top:28px}
+.big4400 b{font-size:84px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.big4400 p{font-size:19px;line-height:1.5;margin:0;color:#DCE4FF}
+/* timeline */
+.tl{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ev{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.ev img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ev .b{padding:20px 22px 24px}
+.ev .y{font-size:34px;font-weight:800;color:var(--blue);letter-spacing:-.03em}
+.ev h4{font-size:19px;margin:6px 0 8px;line-height:1.25}
+.ev p{font-size:15px;line-height:1.5;color:var(--mut);margin:0}
+.ev.noimg .b{padding-top:26px}
+/* quality */
+.q{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.q .docs{display:flex;gap:16px;align-items:flex-end}
+.q .docs img{width:46%;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.12);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:40px;padding:9px 16px;font-size:15px;font-weight:600}
+/* quote */
+.quote{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center}
+.quote .av{width:200px;height:200px;border-radius:50%;background:var(--bg);border:2px dashed #C2C8D4;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:14px;text-align:center}
+.quote blockquote{margin:0;font-size:28px;line-height:1.35;font-weight:600;letter-spacing:-.015em}
+.quote cite{display:block;margin-top:14px;font-style:normal;font-size:16px;color:var(--mut)}
+/* partner */
+.partner{background:var(--navy);color:#fff;padding:60px 0}
+.partner .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+.partner img{height:64px}
+.partner p{margin:0;color:#AEB7CB;font-size:16px;line-height:1.55}
+.partner a.b{background:#fff;color:var(--navy);text-decoration:none;font-weight:700;padding:14px 22px;border-radius:40px;white-space:nowrap}
+.foot{padding:26px 0;font-size:13px;color:var(--mut)}
+.pr{background:#FFF7D6;border:1px solid #F0DE94;color:#5E4B00;font-size:13px;padding:8px 14px;border-radius:8px;display:inline-block}
+@media(max-width:900px){.nums .wrap{grid-template-columns:repeat(2,1fr)}.step,.q,.quote,.partner .wrap{grid-template-columns:1fr}.step:nth-child(even) .ph{order:0}.regions,.tl{grid-template-columns:1fr}.big4400{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="kun" href="index.html">KUN.<span>UZ</span></a>
+<span class="sec">Спецпроект</span>
+<div class="sp"><span class="ad">Реклама</span><span>Партнёр проекта</span><img src="img/logow.png" alt="Чирчикский трансформаторный завод"></div>
+</div></header>
+
+<section class="hero" id="top">
+<img src="img/factory.jpg" alt="Трансформатор ЧТЗ на подстанции, на фоне гор">
+<div class="wrap">
+<div class="kick">Спецпроект Kun.uz и Чирчикского трансформаторного завода</div>
+<h1>От Чирчика до Вены: как устроен завод, который 80 лет делает трансформаторы</h1>
+<p>Сталь, медь, масло и испытание искусственной молнией. Проходим с одним трансформатором весь путь: от листа стали в цеху до подстанции в другой стране.</p>
+<div class="by"><img src="img/logo.png" alt="ЧТЗ"><span>АО «Чирчикский трансформаторный завод»</span></div>
+</div></section>
+
+<section class="nums"><div class="wrap">
+<div><b>1942</b><span>год основания завода</span></div>
+<div><b>1200+</b><span>сотрудников</span></div>
+<div><b>150</b><span>единиц технологического оборудования</span></div>
+<div><b>4400 МВА</b><span>трансформаторов выпущено в 2025 году</span></div>
+<div><b>30+</b><span>стран, куда поставлялось оборудование</span></div>
+</div></section>
+
+<div class="narrow txt">
+<p class="lead">7 декабря 2026 года в Вене генеральному директору завода Джамшиду Каюмову вручили диплом Quality Choice Prize 2026 Европейского общества исследований качества (ESQR). За этой наградой стоит завод, основанный в 1942 году, и его цеха в Чирчике.</p>
+<p>Трансформатор не видно в городе, но без него не работает ни метро, ни завод, ни дом. Мы прошли по цехам ЧТЗ и посмотрели, как делают одну такую машину.</p>
+</div>
+
+<section class="blk"><div class="wrap">
+<div class="lbl">Фильм</div>
+<h2 class="st">Как рождается трансформатор: 9 минут в цехах ЧТЗ</h2>
+<p class="sub">Документальный фильм Kun.uz: от раскроя стали до испытаний в лаборатории. Полная версия на YouTube Kun.uz.</p>
+<div class="video"><img src="img/gin.jpg" alt="Генератор импульсных напряжений в испытательном зале ЧТЗ"><span class="yt">YouTube</span><span class="pl"><svg width="34" height="34" viewBox="0 0 24 24" fill="#0032A0"><path d="M7 4.5v15l12.5-7.5z"/></svg></span><span class="cap">Испытание искусственной молнией: генератор импульсных напряжений ЧТЗ</span></div>
+<p class="note">Демо: длительность и кадры примерные, фильм снимаем после согласования.</p>
+</div></section>
+
+<section class="blk gray" id="path"><div class="wrap">
+<div class="lbl">Путь трансформатора</div>
+<h2 class="st">Семь цехов, через которые проходит один трансформатор</h2>
+<p class="sub">Каждый этап снимаем отдельно: что происходит, на каком оборудовании и кто это делает.</p>
+<div class="steps">
+<div class="step"><div class="ph"><img src="img/georg.jpg" alt="Линия раскроя трансформаторной стали"></div><div><div class="n">01</div><h3>Раскрой электротехнической стали</h3><p>Из рулонов стали нарезают пластины для сердечника. Точность реза определяет, сколько энергии трансформатор потеряет за десятилетия работы.</p><p class="eq">Линия раскроя TBF/ME/EL, производитель GEORG (Германия)</p></div></div>
+<div class="step"><div class="ph"><img src="img/bf.jpg" alt="Стенд сборки магнитопровода"></div><div><div class="n">02</div><h3>Сборка магнитопровода</h3><p>Пластины вручную и на стенде собирают в сердечник, «шихтуют» слой за слоем. Это основа будущего трансформатора.</p><p class="eq">Стенд сборки магнитопровода BFN60000, производитель BF</p></div></div>
+<div class="step"><div class="ph"><img src="img/wind.jpg" alt="Намоточные станки"></div><div><div class="n">03</div><h3>Намотка обмоток</h3><p>Провод наматывают на станках виток к витку. Отсюда девиз завода: «Качество в каждом витке». Провод для обмоток ЧТЗ делает сам: тянет и изолирует.</p><p class="eq">Намоточные станки BFOP-1600 и BFOP-2500; волочильный стан ITA ELECTRIC; изолировка POURTIER</p></div></div>
+<div class="step"><div class="ph"><img src="img/p30.jpg" alt="Сборка активной части трансформатора в цеху"></div><div><div class="n">04</div><h3>Сборка активной части</h3><p>Сердечник и обмотки соединяют в единый блок. Сборщики работают с машиной высотой в несколько метров.</p></div></div>
+<div class="step"><div class="ph"><img src="img/weld.jpg" alt="Линия сборки и сварки"></div><div><div class="n">05</div><h3>Бак, радиаторы и покраска</h3><p>Корпус и радиаторы сваривают роботизированные линии, затем их красят обливом и порошком. Овальные трубки радиаторов отводят тепло лучше пластинчатых.</p><p class="eq">Линии MAEM Robotic &amp; Welding, DMA Heat Technology, PAF</p></div></div>
+<div class="step"><div class="ph"><img src="img/lab.jpg" alt="Лаборатория завода"></div><div><div class="n">06</div><h3>Испытания</h3><p>Каждый трансформатор проходит проверку в лабораториях завода, в том числе импульсом напряжения, как от удара молнии. По словам завода, аналогов этому оборудованию в Узбекистане нет.</p><p class="eq">Генератор импульсных напряжений IGL/2400/200, производитель AME</p></div></div>
+<div class="step"><div class="ph"><img src="img/proj.jpg" alt="Трансформатор ЧТЗ на подстанции"></div><div><div class="n">07</div><h3>Отгрузка и подстанция</h3><p>Готовый трансформатор уезжает на подстанцию в Узбекистане или за рубежом и работает там десятилетиями.</p></div></div>
+</div></div></section>
+
+<section class="blk" id="map"><div class="wrap">
+<div class="lbl">Масштаб</div>
+<h2 class="st">Где работают трансформаторы из Чирчика</h2>
+<p class="sub">Оборудование ЧТЗ поставлялось более чем в 30 стран. Ниже часть проектов 2024-2025 годов.</p>
+<div class="regions">
+<div class="reg"><h4>Узбекистан</h4><p class="cs">Подстанции промышленности и железной дороги</p><ul><li>АГМК</li><li>Подстанции «Ангор», «Парвоз», «Олмос»</li><li>Тяговые подстанции «Бухара» и «Жайхун»</li></ul></div>
+<div class="reg"><h4>Центральная Азия и Кавказ</h4><p class="cs">Казахстан, Кыргызстан, Таджикистан, Туркменистан, Грузия</p><ul><li>ГЭС Бала-Сару и Орто-Кой-Суу, Кыргызстан</li><li>«Новый город» и Каражал, Казахстан</li><li>Дигоми и Табахмела, Грузия</li></ul></div>
+<div class="reg"><h4>Россия и дальние страны</h4><p class="cs">Индия, Пакистан, Турция, Египет, Вьетнам, Республика Корея, Польша, Греция и другие</p><ul><li>Краснокаменск, Курган, Краснодар</li><li>Кузбасс, Когалым, Альметьевск</li><li>Биробиджан</li></ul></div>
+</div>
+<div class="big4400"><b>4400 МВА</b><p>Столько мощности трансформаторов завод выпустил за 2025 год. В спецпроекте переводим эту цифру в понятные сравнения вместе с инженерами ЧТЗ.</p></div>
+</div></section>
+
+<section class="blk gray" id="history"><div class="wrap">
+<div class="lbl">История</div>
+<h2 class="st">80 лет: от Останкинской башни до Вены</h2>
+<p class="sub">Объекты, на которых работали трансформаторы ЧТЗ.</p>
+<div class="tl">
+<div class="ev"><img src="img/hist.jpg" alt="Цех Чирчикского трансформаторного завода"><div class="b"><div class="y">1942</div><h4>Основание завода в Чирчике</h4><p>С этого года ЧТЗ работает в электротехнической отрасли.</p></div></div>
+<div class="ev noimg"><div class="b"><div class="y">«Союз-Аполлон»</div><h4>Трансформаторы для стартового комплекса</h4><p>Электроснабжение стартового комплекса советско-американской космической программы обеспечивали трансформаторы «Система», разработанные в Чирчике.</p></div></div>
+<div class="ev"><img src="img/prod1.jpg" alt="Останкинская башня"><div class="b"><div class="y">1982</div><h4>Останкинская башня</h4><p>Подстанция КТП-1000/10 с сухими трансформаторами ЧТЗ работает на высоте 300 метров.</p></div></div>
+<div class="ev noimg"><div class="b"><div class="y">1983</div><h4>Московский Кремль</h4><p>Подстанции КТП-1600/10 установлены на объектах правительственного комплекса.</p></div></div>
+<div class="ev"><img src="img/p20.jpg" alt="Современный цех ЧТЗ"><div class="b"><div class="y">2025</div><h4>4400 МВА за год</h4><p>Немецкие, итальянские, французские и австрийские линии в цехах.</p></div></div>
+<div class="ev"><img src="img/fon.jpg" alt="Трансформатор ЧТЗ"><div class="b"><div class="y">2026</div><h4>Quality Choice Prize, Вена</h4><p>Премия ESQR за достижения в управлении качеством.</p></div></div>
+</div>
+</div></section>
+
+<section class="blk"><div class="wrap q">
+<div><div class="lbl">Качество</div><h2 class="st">Что проверяют международные лаборатории</h2><p class="sub" style="margin-bottom:0">Трансформаторы ЧТЗ проходят типовые испытания в независимой лаборатории KEMA, а система управления завода сертифицирована по трём стандартам ISO.</p>
+<div class="chips"><span class="chip">ISO 9001</span><span class="chip">ISO 14001</span><span class="chip">ISO 45001</span><span class="chip">KEMA Type Test</span><span class="chip">ГОСТ и IEC</span></div></div>
+<div class="docs"><img src="img/kema.jpg" alt="Сертификат KEMA о типовых испытаниях"><img src="img/tdtn.jpg" alt="Трансформатор ТДТН-63000/220" style="box-shadow:none;border:none"></div>
+</div></section>
+
+<section class="blk gray"><div class="narrow quote" style="max-width:1000px">
+<div class="av">Фото<br>директора</div>
+<div><blockquote>«[Цитата генерального директора о заводе, людях и экспорте: записываем на съёмке]»</blockquote><cite>Джамшид Каюмов, генеральный директор АО «ЧТЗ»</cite></div>
+</div></section>
+
+<section class="partner"><div class="wrap">
+<img src="img/logo.png" alt="Чирчикский трансформаторный завод">
+<p>АО «Чирчикский трансформаторный завод» проектирует и производит трансформаторное оборудование с 1942 года.<br>+998 71 713 03 24 · info@chtz.uz</p>
+<a class="b" href="https://chtz.uz/" target="_blank" rel="noopener">Сайт завода</a>
+</div></section>
+<div class="wrap foot"><span class="pr">Демо для презентации. Материал публикуется с пометкой «Реклама». Тексты и фото уточняются с заводом.</span></div>
+</body>
+</html>
